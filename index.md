@@ -1,10 +1,10 @@
 ---
 title: "Blind Skills"
-subtitle: "A Directory of 83 Free Videos and Podcasts Teaching Nonvisual Skills"
+subtitle: "A Directory of 103 Free Videos and Podcasts Teaching Nonvisual Skills"
 description: "Free videos and podcasts that teach blindness skills, such as cane travel, braille, cooking, and crafts, each heading linking straight to the audio or video, and the whole set playable as one list."
 author: "Jamal Mazrui"
-date: "October 2026"
-version: "v1.1.0"
+date: "December 2026"
+version: "v1.2.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -18,9 +18,11 @@ keywords:
   - structured discovery
 ---
 
+Version 1.2.0, December 2026
+
 ## Introduction {#introduction}
 
-Blind Skills is a directory of 83 free videos and podcasts that each teach a blindness skill: a technique for doing a task without sight. Skills here include cane travel, guiding, braille, cooking, dressing, labeling, handling money, and crafts.
+Blind Skills is a directory of 103 free videos and podcasts that each teach a blindness skill: a technique for doing a task without sight. Skills here include cane travel, guiding, braille, cooking, dressing, labeling, handling money, and crafts.
 
 A lesson is included when all of the following are true:
 
@@ -47,15 +49,15 @@ Each lesson belongs to its publisher. This directory's own text and arrangement 
 - [By the Numbers](#by-the-numbers)
 - [Major Organizations](#major-organizations)
 - [Braille (8)](#cat-braille)
-- [Clothing and Dressing (6)](#cat-clothing-and-dressing)
-- [Cooking and Kitchen (16)](#cat-cooking-and-kitchen)
+- [Clothing and Dressing (7)](#cat-clothing-and-dressing)
+- [Cooking and Kitchen (18)](#cat-cooking-and-kitchen)
 - [Crafts and Tactile Art (5)](#cat-crafts-and-tactile-art)
 - [Guiding and Being Guided (8)](#cat-guiding-and-being-guided)
 - [Health and Personal Care (4)](#cat-health-and-personal-care)
-- [Home Management and Organization (8)](#cat-home-management-and-organization)
+- [Home Management and Organization (15)](#cat-home-management-and-organization)
 - [Learning and Teaching Methods (2)](#cat-learning-and-teaching-methods)
 - [Money and Shopping (3)](#cat-money-and-shopping)
-- [Orientation and Mobility (19)](#cat-orientation-and-mobility)
+- [Orientation and Mobility (29)](#cat-orientation-and-mobility)
 - [Recreation and Fitness (1)](#cat-recreation-and-fitness)
 - [School and Science (3)](#cat-school-and-science)
 - [Appendix A: Lessons by Source](#appendix-a-lessons-by-source)
@@ -65,10 +67,10 @@ Each lesson belongs to its publisher. This directory's own text and arrangement 
 
 ## By the Numbers {#by-the-numbers}
 
-- 83 lessons in 12 groups; the largest is [Orientation and Mobility](#cat-orientation-and-mobility), with 19.
-- Together they run about 19 hours, yet half take 6 minutes or less: most teach one technique in a few minutes, while a recorded class teaches a whole project.
+- 103 lessons in 12 groups; the largest is [Orientation and Mobility](#cat-orientation-and-mobility), with 29.
+- Together they run about 35 hours, yet half take 7 minutes or less: most teach one technique in a few minutes, while a recorded class teaches a whole project.
 - The largest source is Washington State School for the Blind, with 31 lessons.
-- The lessons date from 2008 to 2026; 16 of the 83 (19%) are from the last five years.
+- The lessons date from 2008 to 2026; 26 of the 103 (25%) are from the last five years.
 
 ## Major Organizations {#major-organizations}
 
@@ -77,7 +79,7 @@ These organizations were searched on purpose. Many of their recordings are meeti
 - **American Council of the Blind:** five craft classes from ACB Crafters, taught by ear, on knitting, braiding, and braille drawing.
 - **American Foundation for the Blind:** two short videos on writing braille, by slate and by braillewriter.
 - **CNIB:** two videos on the sighted guide technique.
-- **National Federation of the Blind:** its seminar on structured discovery, plus a lesson filmed at the Colorado Center for the Blind, one of its three training centers. The centers post few lesson recordings; most of what they publish describes their programs.
+- **National Federation of the Blind:** its seminar on structured discovery, a lesson filmed at the Colorado Center for the Blind, one of its three training centers, and 20 classes in cane travel and daily living from its Seniors Division's virtual retreats for blind seniors. The centers post few lesson recordings; most of what they publish describes their programs.
 - **RNIB:** three videos on guiding.
 - **Vision Support America:** one lesson, on trailing a wall; its other videos are mostly tips for using remaining vision. It is a free initiative of Braille Institute.
 - **World Blind Union:** no lesson found; its recordings are mainly advocacy and policy.
@@ -176,7 +178,7 @@ A teacher of blind students demonstrates writing braille with a slate and stylus
 
 **Year:** 2014
 
-## Clothing and Dressing (6) {#cat-clothing-and-dressing}
+## Clothing and Dressing (7) {#cat-clothing-and-dressing}
 
 Fastening, folding, matching, and caring for clothes by touch and by system.
 
@@ -184,7 +186,7 @@ Fastening, folding, matching, and caring for clothes by touch and by system.
 
 A step-by-step method for folding clothes neatly by touch.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Folding Clothes"}
 
 **Length:** 5 minutes
 
@@ -196,11 +198,29 @@ A step-by-step method for folding clothes neatly by touch.
 
 **Year:** 2008
 
+### [Laundry, Labeling Clothing, and Color Identifiers](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-21-21_DailyLiving.m4a) {#skill-laundry-labeling-clothing-and-color-identifiers}
+
+A daily living class on doing laundry and on labeling clothing so its colors can be known without sight.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Laundry, Labeling Clothing, and Color Identifiers"}
+
+**Audience:** Seniors
+
+**Length:** 41 minutes
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Doing laundry and labeling clothing
+
+**Source:** National Federation of the Blind
+
+**Year:** 2021
+
 ### [Learn to Button](https://www.youtube.com/watch?v=3qMRaIJ3D3o) {#skill-learn-to-button}
 
 How to line up and fasten buttons without looking.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Learn to Button"}
 
 **Length:** 4 minutes
 
@@ -216,7 +236,7 @@ How to line up and fasten buttons without looking.
 
 A tactile method for tying shoelaces.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Learn to Tie a Shoe"}
 
 **Length:** 5 minutes
 
@@ -232,7 +252,7 @@ A tactile method for tying shoelaces.
 
 How to start and close a zipper by feel.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Learn to Zip"}
 
 **Length:** 3 minutes
 
@@ -248,7 +268,7 @@ How to start and close a zipper by feel.
 
 Systems for knowing which clothes go together when you cannot see their colors.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Matching Clothes, Part 1"}
 
 **Length:** 5 minutes
 
@@ -264,7 +284,7 @@ Systems for knowing which clothes go together when you cannot see their colors.
 
 More ways to organize and mark clothes so outfits match.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Matching Clothes, Part 2"}
 
 **Length:** 7 minutes
 
@@ -276,7 +296,7 @@ More ways to organize and mark clothes so outfits match.
 
 **Year:** 2008
 
-## Cooking and Kitchen (16) {#cat-cooking-and-kitchen}
+## Cooking and Kitchen (18) {#cat-cooking-and-kitchen}
 
 Preparing food, pouring, measuring, and using kitchen appliances safely without sight.
 
@@ -284,7 +304,7 @@ Preparing food, pouring, measuring, and using kitchen appliances safely without 
 
 Two members of the Hadley community share their own tips for continuing to cook after losing some vision.
 
-[Source page](https://hadleyhelps.org/podcasts/hadley-presents/cooking-after-vision-loss)
+[Source page](https://hadleyhelps.org/podcasts/hadley-presents/cooking-after-vision-loss){: aria-label="Source page for Cooking After Vision Loss"}
 
 [Transcript](https://hadleyhelps.org/sites/default/files/2025-11/2025-11-06_Hadley_Presents_Cooking_After_Vision_Loss_TRANSCRIPT.docx)
 
@@ -326,11 +346,51 @@ A blind chef gives practical tips, tricks, and adaptive tools for cooking and ba
 
 **Year:** 2024
 
+### [Cooking with Shelley: Finish the Dinner](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-24-21_DailyLiving.m4a) {#skill-cooking-with-shelley-finish-the-dinner}
+
+The second cooking class of the retreat, finishing the dinner begun earlier in the week.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Cooking with Shelley: Finish the Dinner"}
+
+**Audience:** Seniors
+
+**Length:** 58 minutes
+
+**Presenter:** Shelley Coppel
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Preparing a dinner
+
+**Source:** National Federation of the Blind
+
+**Year:** 2021
+
+### [Cooking with Shelley: Step by Step Dinner Preparations](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-20-21_DailyLiving.m4a) {#skill-cooking-with-shelley-step-by-step-dinner-preparations}
+
+A blind cook walks seniors step by step through preparing a dinner without sight.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Cooking with Shelley: Step by Step Dinner Preparations"}
+
+**Audience:** Seniors
+
+**Length:** 58 minutes
+
+**Presenter:** Shelley Coppel
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Preparing a dinner
+
+**Source:** National Federation of the Blind
+
+**Year:** 2021
+
 ### [Fruit and Veggie Prep](https://www.youtube.com/watch?v=cDnKK0IeAbg) {#skill-fruit-and-veggie-prep}
 
 Washing, peeling, and cutting fruits and vegetables safely by touch.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Fruit and Veggie Prep"}
 
 **Length:** 8 minutes
 
@@ -402,7 +462,7 @@ A liquid level indicator that vibrates instead of beeping, useful when hearing i
 
 The founder of The Blind Kitchen shares how she overcame fear in the kitchen, with tips on cut gloves, heat gloves, work trays, and portion scoops.
 
-[Source page](https://hadleyhelps.org/podcasts/hadley-presents/kitchen-vision-loss)
+[Source page](https://hadleyhelps.org/podcasts/hadley-presents/kitchen-vision-loss){: aria-label="Source page for In the Kitchen with Vision Loss"}
 
 [Transcript](https://hadleyhelps.org/sites/default/files/2025-04/2025-04-24_Hadley_Presents_In_the_Kitchen_with_Vision_Loss_TRANSCRIPT.docx)
 
@@ -436,7 +496,7 @@ A better way to cook ground meat and similar foods with little or no sight, plus
 
 Spreading, stacking, and cutting a sandwich using touch and organization.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Making a Sandwich"}
 
 **Length:** 4 minutes
 
@@ -468,7 +528,7 @@ A cooking instructor at a structured discovery training center teaches a student
 
 Setting and using a microwave oven without reading its display.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Microwave Use"}
 
 **Length:** 3 minutes
 
@@ -484,7 +544,7 @@ Setting and using a microwave oven without reading its display.
 
 Setting an oven and placing and removing food safely without sight.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Oven Use"}
 
 **Length:** 7 minutes
 
@@ -500,7 +560,7 @@ Setting an oven and placing and removing food safely without sight.
 
 Techniques for pouring cold and hot liquids without spilling.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Pouring Liquids"}
 
 **Length:** 6 minutes
 
@@ -516,7 +576,7 @@ Techniques for pouring cold and hot liquids without spilling.
 
 Centering pans, setting burners, and cooking safely on a stovetop.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Stovetop Use"}
 
 **Length:** 8 minutes
 
@@ -536,7 +596,7 @@ Knitting, braiding, and making tactile pictures by touch, with audio-only instru
 
 One teacher shows how to braid yarn and then hair; another makes pom-poms with a pom-pom maker and then a tassel.
 
-[Source page](https://acbmedia.org/category/crafters/)
+[Source page](https://acbmedia.org/category/crafters/){: aria-label="Source page for Braids, Pom-poms and Tassels"}
 
 **Length:** 60 minutes
 
@@ -554,7 +614,7 @@ One teacher shows how to braid yarn and then hair; another makes pom-poms with a
 
 E-wrapping and binding off a hat on a knitting loom, with tips on laddering and winding yarn.
 
-[Source page](https://acbmedia.org/category/crafters/)
+[Source page](https://acbmedia.org/category/crafters/){: aria-label="Source page for Frosty Hat: Loom Knitting"}
 
 **Length:** 34 minutes
 
@@ -572,7 +632,7 @@ E-wrapping and binding off a hat on a knitting loom, with tips on laddering and 
 
 How to draw a pumpkin and a spider using a braillewriter or a slate and stylus.
 
-[Source page](https://acbmedia.org/category/crafters/)
+[Source page](https://acbmedia.org/category/crafters/){: aria-label="Source page for Halloween Braille Drawings"}
 
 **Length:** 94 minutes
 
@@ -590,7 +650,7 @@ How to draw a pumpkin and a spider using a braillewriter or a slate and stylus.
 
 Braille drawings of a frilly Christmas tree, a holiday bell, a candy cane, and a dreidel.
 
-[Source page](https://www.acbmedia.org/2021/01/11/holiday-braille-drawings-with-minh-from-november-29-2020/)
+[Source page](https://www.acbmedia.org/2021/01/11/holiday-braille-drawings-with-minh-from-november-29-2020/){: aria-label="Source page for Holiday Braille Drawings"}
 
 **Length:** 121 minutes
 
@@ -608,7 +668,7 @@ Braille drawings of a frilly Christmas tree, a holiday bell, a candy cane, and a
 
 Two teachers show students how to purl and bind off with knitting needles, then answer questions.
 
-[Source page](https://acbmedia.org/category/crafters/)
+[Source page](https://acbmedia.org/category/crafters/){: aria-label="Source page for Needle Knitting: Binding Off"}
 
 **Length:** 43 minutes
 
@@ -644,7 +704,7 @@ The human guide technique, also called sighted guide, explained for orientation 
 
 Dolly describes how to guide someone who is blind or partially sighted.
 
-[Source page](https://www.rnib.org.uk/guiding)
+[Source page](https://www.rnib.org.uk/guiding){: aria-label="Source page for Guiding Blind and Partially Sighted People: Dolly"}
 
 **Audience:** Sighted guides
 
@@ -662,7 +722,7 @@ Dolly describes how to guide someone who is blind or partially sighted.
 
 Giles describes how to guide someone who is blind or partially sighted.
 
-[Source page](https://www.rnib.org.uk/guiding)
+[Source page](https://www.rnib.org.uk/guiding){: aria-label="Source page for Guiding Blind and Partially Sighted People: Giles"}
 
 **Audience:** Sighted guides
 
@@ -722,7 +782,7 @@ How to assist a person with a vision impairment as a guide, from a video first m
 
 How to walk with a human guide, and how to serve as one.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Sighted Guide Techniques"}
 
 **Length:** 3 minutes
 
@@ -756,7 +816,7 @@ Grooming, taking medicine, caring for a prosthetic eye, and tracking health with
 
 How to remove, clean, and replace a prosthetic eye.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Prosthetic Eye"}
 
 **Length:** 6 minutes
 
@@ -772,7 +832,7 @@ How to remove, clean, and replace a prosthetic eye.
 
 Ways to tell medicines apart and take the right dose without reading labels.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Self Medicating Techniques"}
 
 **Length:** 8 minutes
 
@@ -788,7 +848,7 @@ Ways to tell medicines apart and take the right dose without reading labels.
 
 Shaving safely and thoroughly by touch.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Shaving Techniques for the Blind"}
 
 **Length:** 10 minutes
 
@@ -804,7 +864,7 @@ Shaving safely and thoroughly by touch.
 
 Low- and high-tech ways to read a thermometer, scale, blood pressure monitor, or glucose meter, and to track your health.
 
-[Source page](https://hadleyhelps.org/podcasts/hadley-presents/staying-top-your-health-when-vision-changes)
+[Source page](https://hadleyhelps.org/podcasts/hadley-presents/staying-top-your-health-when-vision-changes){: aria-label="Source page for Staying on Top of Your Health When Vision Changes"}
 
 [Transcript](https://hadleyhelps.org/sites/default/files/2026-02/2026-02-26_Hadley_Presents_Staying_on_Top_of_Your_Health_TRANSCRIPT.docx)
 
@@ -820,7 +880,7 @@ Low- and high-tech ways to read a thermometer, scale, blood pressure monitor, or
 
 **Year:** 2026
 
-## Home Management and Organization (8) {#cat-home-management-and-organization}
+## Home Management and Organization (15) {#cat-home-management-and-organization}
 
 Labeling, cleaning, keeping things findable, and handling paperwork.
 
@@ -828,7 +888,7 @@ Labeling, cleaning, keeping things findable, and handling paperwork.
 
 Braille index cards kept in a divided holder as a way to identify and organize household items and information.
 
-[Source page](https://blindabilities.com/?p=1848)
+[Source page](https://blindabilities.com/?p=1848){: aria-label="Source page for The Caliber Organizer and PermaBraille Index Cards from APH"}
 
 **Length:** 6 minutes
 
@@ -842,11 +902,137 @@ Braille index cards kept in a divided holder as a way to identify and organize h
 
 **Year:** 2016
 
+### [Daily Living for Seniors, January 23, 2023](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/SR-Retreat2023/mp3/01-23-23_DailyLiving.mp3) {#skill-daily-living-for-seniors-january-23-2023}
+
+Day 1 of five daily living skills classes at a virtual retreat for blind seniors.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Daily Living for Seniors, January 23, 2023"}
+
+**Audience:** Seniors
+
+**Length:** 36 minutes
+
+**Series:** 2023 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Daily living skills
+
+**Source:** National Federation of the Blind
+
+**Year:** 2023
+
+### [Daily Living for Seniors, January 24, 2023](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/SR-Retreat2023/mp3/01-24-23_DailyLiving.mp3) {#skill-daily-living-for-seniors-january-24-2023}
+
+Day 2 of five daily living skills classes at a virtual retreat for blind seniors.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Daily Living for Seniors, January 24, 2023"}
+
+**Audience:** Seniors
+
+**Length:** 27 minutes
+
+**Series:** 2023 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Daily living skills
+
+**Source:** National Federation of the Blind
+
+**Year:** 2023
+
+### [Daily Living for Seniors, January 25, 2023](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/SR-Retreat2023/mp3/01-25-23_DailyLiving.mp3) {#skill-daily-living-for-seniors-january-25-2023}
+
+Day 3 of five daily living skills classes at a virtual retreat for blind seniors.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Daily Living for Seniors, January 25, 2023"}
+
+**Audience:** Seniors
+
+**Length:** 22 minutes
+
+**Series:** 2023 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Daily living skills
+
+**Source:** National Federation of the Blind
+
+**Year:** 2023
+
+### [Daily Living for Seniors, January 26, 2023](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/SR-Retreat2023/mp3/01-26-23_DailyLiving.mp3) {#skill-daily-living-for-seniors-january-26-2023}
+
+Day 4 of five daily living skills classes at a virtual retreat for blind seniors.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Daily Living for Seniors, January 26, 2023"}
+
+**Audience:** Seniors
+
+**Length:** 52 minutes
+
+**Series:** 2023 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Daily living skills
+
+**Source:** National Federation of the Blind
+
+**Year:** 2023
+
+### [Daily Living for Seniors, January 27, 2023](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/SR-Retreat2023/mp3/01-27-23_DailyLiving.mp3) {#skill-daily-living-for-seniors-january-27-2023}
+
+Day 5 of five daily living skills classes at a virtual retreat for blind seniors.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Daily Living for Seniors, January 27, 2023"}
+
+**Audience:** Seniors
+
+**Length:** 48 minutes
+
+**Series:** 2023 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Daily living skills
+
+**Source:** National Federation of the Blind
+
+**Year:** 2023
+
+### [Daily Living for Seniors: Clean Sweep](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-23-21_DailyLiving.m4a) {#skill-daily-living-for-seniors-clean-sweep}
+
+A daily living class on household cleaning without sight.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Daily Living for Seniors: Clean Sweep"}
+
+**Audience:** Seniors
+
+**Length:** 58 minutes
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Cleaning the house
+
+**Source:** National Federation of the Blind
+
+**Year:** 2021
+
+### [Daily Living for Seniors: The Printed Word](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-22-21_DailyLiving.m4a) {#skill-daily-living-for-seniors-the-printed-word}
+
+A daily living class on handling printed material, such as mail and labels, without sight.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Daily Living for Seniors: The Printed Word"}
+
+**Audience:** Seniors
+
+**Length:** 54 minutes
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Handling printed material
+
+**Source:** National Federation of the Blind
+
+**Year:** 2021
+
 ### [Getting Organized After Vision Loss](https://cdn.hadleyhelps.org/HadleyPresents/AudioTrack/2026-01-01.mp3) {#skill-getting-organized-after-vision-loss}
 
 The Hadley team shares the routines and habits that keep their homes organized, calm, and safe.
 
-[Source page](https://hadleyhelps.org/podcasts/hadley-presents/getting-organized-after-vision-loss)
+[Source page](https://hadleyhelps.org/podcasts/hadley-presents/getting-organized-after-vision-loss){: aria-label="Source page for Getting Organized After Vision Loss"}
 
 [Transcript](https://hadleyhelps.org/sites/default/files/2025-12/2026-01-01_Hadley_Presents_Getting_Organized_After_Vision_Loss_TRANSCRIPT.docx)
 
@@ -866,7 +1052,7 @@ The Hadley team shares the routines and habits that keep their homes organized, 
 
 Ways to label items so you can find and identify them by touch.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Labeling, Part 1"}
 
 **Length:** 4 minutes
 
@@ -882,7 +1068,7 @@ Ways to label items so you can find and identify them by touch.
 
 More labeling methods and materials for a well-marked home.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Labeling, Part 2"}
 
 **Length:** 11 minutes
 
@@ -898,7 +1084,7 @@ More labeling methods and materials for a well-marked home.
 
 Putting on sheets and blankets neatly without sight.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Making a Bed"}
 
 **Length:** 10 minutes
 
@@ -914,7 +1100,7 @@ Putting on sheets and blankets neatly without sight.
 
 Tips and tools for choosing cards, writing messages, finding gifts, and staying organized through the holidays.
 
-[Source page](https://hadleyhelps.org/podcasts/hadley-presents/managing-holiday-cards-and-gifts-vision-loss)
+[Source page](https://hadleyhelps.org/podcasts/hadley-presents/managing-holiday-cards-and-gifts-vision-loss){: aria-label="Source page for Managing Holiday Cards and Gifts with Vision Loss"}
 
 [Transcript](https://hadleyhelps.org/sites/default/files/2025-11/2025-11-20_Hadley_Presents_Managing_Holiday_Cards_and_Gifts_TRANSCRIPT.docx)
 
@@ -934,7 +1120,7 @@ Tips and tools for choosing cards, writing messages, finding gifts, and staying 
 
 A systematic pattern for sweeping a floor so no area is missed.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Sweeping Skills"}
 
 **Length:** 8 minutes
 
@@ -950,7 +1136,7 @@ A systematic pattern for sweeping a floor so no area is missed.
 
 Tips and strategies for filling out forms, from the doctor's office to taxes.
 
-[Source page](https://hadleyhelps.org/podcasts/hadley-presents/tackling-paperwork-and-forms-vision-loss)
+[Source page](https://hadleyhelps.org/podcasts/hadley-presents/tackling-paperwork-and-forms-vision-loss){: aria-label="Source page for Tackling Paperwork and Forms with Vision Loss"}
 
 [Transcript](https://hadleyhelps.org/sites/default/files/2026-04/2026-04-23_Hadley_Presents_Tackling_Paperwork_and_Forms_TRANSCRIPT.docx)
 
@@ -988,7 +1174,7 @@ A webinar on teaching independent living skills to blind and low vision students
 
 A convention seminar on learning concepts rather than keystroke scripts, so you can explore, recover, and adapt when an app changes.
 
-[Source page](https://nfb.org/resources/publications-and-media/access-podcast/using-principles-structured-discovery-when-learning)
+[Source page](https://nfb.org/resources/publications-and-media/access-podcast/using-principles-structured-discovery-when-learning){: aria-label="Source page for Using Principles of Structured Discovery When Learning Technology"}
 
 **Length:** 64 minutes
 
@@ -1012,7 +1198,7 @@ Identifying bills and coins and handling money without sight.
 
 A folding system that lets you tell paper bills apart by touch.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Folding Money"}
 
 **Length:** 4 minutes
 
@@ -1044,7 +1230,7 @@ How to tell coins apart by size and edge, and check your change at a store.
 
 **Year:** 2024
 
-## Orientation and Mobility (19) {#cat-orientation-and-mobility}
+## Orientation and Mobility (29) {#cat-orientation-and-mobility}
 
 Cane technique, getting familiar with spaces, public transit, guide dogs, and air travel.
 
@@ -1052,7 +1238,7 @@ Cane technique, getting familiar with spaces, public transit, guide dogs, and ai
 
 An airline executive with macular degeneration explains how to navigate airports and use airline assistance.
 
-[Source page](https://hadleyhelps.org/podcasts/hadley-presents/air-travel-and-vision-loss-0)
+[Source page](https://hadleyhelps.org/podcasts/hadley-presents/air-travel-and-vision-loss-0){: aria-label="Source page for Air Travel and Vision Loss"}
 
 [Transcript](https://hadleyhelps.org/sites/default/files/2026-06/2026-06-25_Hadley_Presents_Air_Travel_Vis_Loss_RERUN_TRANSCRIPT.docx)
 
@@ -1084,7 +1270,7 @@ The basics of using a long white cane indoors, for a child and parent getting st
 
 Learning the layout of a whole building and its landmarks.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Building Familiarization, Part 4"}
 
 **Length:** 2 minutes
 
@@ -1110,11 +1296,197 @@ General and specific tips for cane travel in everyday situations, from a state a
 
 **Year:** 2011
 
+### [Cane Travel for Seniors, January 23, 2023](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/SR-Retreat2023/mp3/01-23-23_CaneTravel.mp3) {#skill-cane-travel-for-seniors-january-23-2023}
+
+Day 1 of five cane travel classes at a virtual retreat for blind seniors.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Cane Travel for Seniors, January 23, 2023"}
+
+**Audience:** Seniors
+
+**Length:** 36 minutes
+
+**Series:** 2023 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Cane travel
+
+**Source:** National Federation of the Blind
+
+**Year:** 2023
+
+### [Cane Travel for Seniors, January 24, 2023](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/SR-Retreat2023/mp3/01-24-23_CaneTravel.mp3) {#skill-cane-travel-for-seniors-january-24-2023}
+
+Day 2 of five cane travel classes at a virtual retreat for blind seniors.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Cane Travel for Seniors, January 24, 2023"}
+
+**Audience:** Seniors
+
+**Length:** 30 minutes
+
+**Series:** 2023 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Cane travel
+
+**Source:** National Federation of the Blind
+
+**Year:** 2023
+
+### [Cane Travel for Seniors, January 25, 2023](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/SR-Retreat2023/mp3/01-25-23_CaneTravel.mp3) {#skill-cane-travel-for-seniors-january-25-2023}
+
+Day 3 of five cane travel classes at a virtual retreat for blind seniors.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Cane Travel for Seniors, January 25, 2023"}
+
+**Audience:** Seniors
+
+**Length:** 34 minutes
+
+**Series:** 2023 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Cane travel
+
+**Source:** National Federation of the Blind
+
+**Year:** 2023
+
+### [Cane Travel for Seniors, January 26, 2023](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/SR-Retreat2023/mp3/01-26-23_CaneTravel.mp3) {#skill-cane-travel-for-seniors-january-26-2023}
+
+Day 4 of five cane travel classes at a virtual retreat for blind seniors.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Cane Travel for Seniors, January 26, 2023"}
+
+**Audience:** Seniors
+
+**Length:** 54 minutes
+
+**Series:** 2023 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Cane travel
+
+**Source:** National Federation of the Blind
+
+**Year:** 2023
+
+### [Cane Travel for Seniors, January 27, 2023](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/SR-Retreat2023/mp3/01-27-23_CaneTravel.mp3) {#skill-cane-travel-for-seniors-january-27-2023}
+
+Day 5 of five cane travel classes at a virtual retreat for blind seniors.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Cane Travel for Seniors, January 27, 2023"}
+
+**Audience:** Seniors
+
+**Length:** 51 minutes
+
+**Series:** 2023 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Cane travel
+
+**Source:** National Federation of the Blind
+
+**Year:** 2023
+
+### [Cane Travel for Seniors: Crossing Streets and Shorelining](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-23-21_CaneTravel.m4a) {#skill-cane-travel-for-seniors-crossing-streets-and-shorelining}
+
+A class on crossing streets with traffic lights, with stop signs and with no markings, and on shorelining along an edge.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Cane Travel for Seniors: Crossing Streets and Shorelining"}
+
+**Audience:** Seniors
+
+**Length:** 57 minutes
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Crossing streets and shorelining
+
+**Source:** National Federation of the Blind
+
+**Year:** 2021
+
+### [Cane Travel for Seniors: Indoor Travel](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-21-21_CaneTravel.m4a) {#skill-cane-travel-for-seniors-indoor-travel}
+
+A class on traveling indoors with a cane: finding landmarks, using cardinal directions, arcing the cane, and noticing sounds, echoes and floor textures.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Cane Travel for Seniors: Indoor Travel"}
+
+**Audience:** Seniors
+
+**Length:** 59 minutes
+
+**Presenter:** Winford Haynes
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Traveling indoors with a cane
+
+**Source:** National Federation of the Blind
+
+**Year:** 2021
+
+### [Cane Travel for Seniors: Outdoor Travel](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-22-21_CaneTravel.m4a) {#skill-cane-travel-for-seniors-outdoor-travel}
+
+A class on traveling outdoors with a cane: sound cues, using the sun for cardinal directions, traffic flow and entering buildings.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Cane Travel for Seniors: Outdoor Travel"}
+
+**Audience:** Seniors
+
+**Length:** 59 minutes
+
+**Presenter:** Winford Haynes
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Traveling outdoors with a cane
+
+**Source:** National Federation of the Blind
+
+**Year:** 2021
+
+### [Cane Travel for Seniors: Public Transportation](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-24-21_CaneTravel.m4a) {#skill-cane-travel-for-seniors-public-transportation}
+
+A class on using a cane to travel by bus and other public transportation.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Cane Travel for Seniors: Public Transportation"}
+
+**Audience:** Seniors
+
+**Length:** 57 minutes
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Traveling by public transit with a cane
+
+**Source:** National Federation of the Blind
+
+**Year:** 2021
+
+### [Cane Travel for Seniors: What the Cane Can Do for You](https://seniors.nfb.org/sites/seniors.nfb.org/files/docs/2021Retreat/09-20-21_CaneTravel.m4a) {#skill-cane-travel-for-seniors-what-the-cane-can-do-for-you}
+
+The first cane travel class of a week-long virtual retreat for blind seniors, on what a long white cane can do and how to begin using one.
+
+[Source page](https://seniors.nfb.org/archived-senior-retreats){: aria-label="Source page for Cane Travel for Seniors: What the Cane Can Do for You"}
+
+**Audience:** Seniors
+
+**Length:** 59 minutes
+
+**Presenter:** Winford Haynes
+
+**Series:** 2021 NFB Seniors Division Virtual Senior Retreat
+
+**Skill:** Getting started with a long white cane
+
+**Source:** National Federation of the Blind
+
+**Year:** 2021
+
 ### [Compass Help, Part 3](https://www.youtube.com/watch?v=OO5UAbzY3_4) {#skill-compass-help-part-3}
 
 Using compass directions to stay oriented in rooms and buildings.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Compass Help, Part 3"}
 
 **Length:** 2 minutes
 
@@ -1130,7 +1502,7 @@ Using compass directions to stay oriented in rooms and buildings.
 
 The constant contact cane technique and how to find and approach doors.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Constant Contact and Approaching Doors, Part 2"}
 
 **Length:** 2 minutes
 
@@ -1258,7 +1630,7 @@ Why and how to keep the cane in step with your feet, an important safety skill.
 
 Checking the center of a room after learning its walls.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Inside the Room, Part 2"}
 
 **Length:** 3 minutes
 
@@ -1274,7 +1646,7 @@ Checking the center of a room after learning its walls.
 
 Using cane skills and landmarks to find a bus stop.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Locate a Bus Stop, Part 3"}
 
 **Length:** 3 minutes
 
@@ -1290,7 +1662,7 @@ Using cane skills and landmarks to find a bus stop.
 
 Learning a new room by tracing its walls.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Perimeter Search, Part 1"}
 
 **Length:** 7 minutes
 
@@ -1306,7 +1678,7 @@ Learning a new room by tracing its walls.
 
 The two-point touch technique and how to follow an edge, called shorelining.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Two-Point Touch and Shorelining, Part 1"}
 
 **Length:** 4 minutes
 
@@ -1336,7 +1708,7 @@ Staying active and enjoying sports and the outdoors with vision loss.
 
 Two golfers explain how they adapted their game, from marking clubs and choosing balls to finding supportive partners.
 
-[Source page](https://hadleyhelps.org/podcasts/hadley-presents/golfing-vision-loss)
+[Source page](https://hadleyhelps.org/podcasts/hadley-presents/golfing-vision-loss){: aria-label="Source page for Golfing with Vision Loss"}
 
 [Transcript](https://hadleyhelps.org/sites/default/files/2026-03/2026-03-12_Hadley_Presents_Golfing_with_Vision_Loss_TRANSCRIPT.docx)
 
@@ -1360,7 +1732,7 @@ Nonvisual techniques for the school cafeteria and the science lab.
 
 Nonvisual techniques for the school cafeteria, from the line to the table.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Cafeteria Skills for the Blind or Visually Impaired Student"}
 
 **Length:** 8 minutes
 
@@ -1376,7 +1748,7 @@ Nonvisual techniques for the school cafeteria, from the line to the table.
 
 Nonvisual techniques for carrying out a science experiment.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Lab Experiment"}
 
 **Length:** 7 minutes
 
@@ -1392,7 +1764,7 @@ Nonvisual techniques for carrying out a science experiment.
 
 Setting up a science lab station so it can be worked by touch.
 
-[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips)
+[Source page](https://www.wssb.wa.gov/services/video-clips-blindness-tips){: aria-label="Source page for Lab Prep"}
 
 **Length:** 6 minutes
 
@@ -1468,8 +1840,28 @@ Sources in alphabetical order, with lessons whose source is not stated last.
 
 - [Basic Human Guide Technique](#skill-basic-human-guide-technique)
 
-### National Federation of the Blind (1) {#by-source-national-federation-of-the-blind}
+### National Federation of the Blind (21) {#by-source-national-federation-of-the-blind}
 
+- [Cane Travel for Seniors, January 23, 2023](#skill-cane-travel-for-seniors-january-23-2023)
+- [Cane Travel for Seniors, January 24, 2023](#skill-cane-travel-for-seniors-january-24-2023)
+- [Cane Travel for Seniors, January 25, 2023](#skill-cane-travel-for-seniors-january-25-2023)
+- [Cane Travel for Seniors, January 26, 2023](#skill-cane-travel-for-seniors-january-26-2023)
+- [Cane Travel for Seniors, January 27, 2023](#skill-cane-travel-for-seniors-january-27-2023)
+- [Cane Travel for Seniors: Crossing Streets and Shorelining](#skill-cane-travel-for-seniors-crossing-streets-and-shorelining)
+- [Cane Travel for Seniors: Indoor Travel](#skill-cane-travel-for-seniors-indoor-travel)
+- [Cane Travel for Seniors: Outdoor Travel](#skill-cane-travel-for-seniors-outdoor-travel)
+- [Cane Travel for Seniors: Public Transportation](#skill-cane-travel-for-seniors-public-transportation)
+- [Cane Travel for Seniors: What the Cane Can Do for You](#skill-cane-travel-for-seniors-what-the-cane-can-do-for-you)
+- [Cooking with Shelley: Finish the Dinner](#skill-cooking-with-shelley-finish-the-dinner)
+- [Cooking with Shelley: Step by Step Dinner Preparations](#skill-cooking-with-shelley-step-by-step-dinner-preparations)
+- [Daily Living for Seniors, January 23, 2023](#skill-daily-living-for-seniors-january-23-2023)
+- [Daily Living for Seniors, January 24, 2023](#skill-daily-living-for-seniors-january-24-2023)
+- [Daily Living for Seniors, January 25, 2023](#skill-daily-living-for-seniors-january-25-2023)
+- [Daily Living for Seniors, January 26, 2023](#skill-daily-living-for-seniors-january-26-2023)
+- [Daily Living for Seniors, January 27, 2023](#skill-daily-living-for-seniors-january-27-2023)
+- [Daily Living for Seniors: Clean Sweep](#skill-daily-living-for-seniors-clean-sweep)
+- [Daily Living for Seniors: The Printed Word](#skill-daily-living-for-seniors-the-printed-word)
+- [Laundry, Labeling Clothing, and Color Identifiers](#skill-laundry-labeling-clothing-and-color-identifiers)
 - [Using Principles of Structured Discovery When Learning Technology](#skill-using-principles-of-structured-discovery-when-learning-technology)
 
 ### Nebraska Commission for the Blind and Visually Impaired (1) {#by-source-nebraska-commission-for-the-blind-and-visually-impaired}
@@ -1574,11 +1966,34 @@ Newest first.
 - [How to Use a Vibrating Liquid Level Indicator](#skill-how-to-use-a-vibrating-liquid-level-indicator) (VisAbility)
 - [The Human Guide Technique](#skill-the-human-guide-technique)
 
-### 2021 (4) {#by-year-2021}
+### 2023 (10) {#by-year-2023}
+
+- [Cane Travel for Seniors, January 23, 2023](#skill-cane-travel-for-seniors-january-23-2023) (National Federation of the Blind)
+- [Cane Travel for Seniors, January 24, 2023](#skill-cane-travel-for-seniors-january-24-2023) (National Federation of the Blind)
+- [Cane Travel for Seniors, January 25, 2023](#skill-cane-travel-for-seniors-january-25-2023) (National Federation of the Blind)
+- [Cane Travel for Seniors, January 26, 2023](#skill-cane-travel-for-seniors-january-26-2023) (National Federation of the Blind)
+- [Cane Travel for Seniors, January 27, 2023](#skill-cane-travel-for-seniors-january-27-2023) (National Federation of the Blind)
+- [Daily Living for Seniors, January 23, 2023](#skill-daily-living-for-seniors-january-23-2023) (National Federation of the Blind)
+- [Daily Living for Seniors, January 24, 2023](#skill-daily-living-for-seniors-january-24-2023) (National Federation of the Blind)
+- [Daily Living for Seniors, January 25, 2023](#skill-daily-living-for-seniors-january-25-2023) (National Federation of the Blind)
+- [Daily Living for Seniors, January 26, 2023](#skill-daily-living-for-seniors-january-26-2023) (National Federation of the Blind)
+- [Daily Living for Seniors, January 27, 2023](#skill-daily-living-for-seniors-january-27-2023) (National Federation of the Blind)
+
+### 2021 (14) {#by-year-2021}
 
 - [Basic Human Guide Technique](#skill-basic-human-guide-technique) (Kansas State School for the Blind)
 - [Braids, Pom-poms and Tassels](#skill-braids-pom-poms-and-tassels) (American Council of the Blind)
+- [Cane Travel for Seniors: Crossing Streets and Shorelining](#skill-cane-travel-for-seniors-crossing-streets-and-shorelining) (National Federation of the Blind)
+- [Cane Travel for Seniors: Indoor Travel](#skill-cane-travel-for-seniors-indoor-travel) (National Federation of the Blind)
+- [Cane Travel for Seniors: Outdoor Travel](#skill-cane-travel-for-seniors-outdoor-travel) (National Federation of the Blind)
+- [Cane Travel for Seniors: Public Transportation](#skill-cane-travel-for-seniors-public-transportation) (National Federation of the Blind)
+- [Cane Travel for Seniors: What the Cane Can Do for You](#skill-cane-travel-for-seniors-what-the-cane-can-do-for-you) (National Federation of the Blind)
+- [Cooking with Shelley: Finish the Dinner](#skill-cooking-with-shelley-finish-the-dinner) (National Federation of the Blind)
+- [Cooking with Shelley: Step by Step Dinner Preparations](#skill-cooking-with-shelley-step-by-step-dinner-preparations) (National Federation of the Blind)
+- [Daily Living for Seniors: Clean Sweep](#skill-daily-living-for-seniors-clean-sweep) (National Federation of the Blind)
+- [Daily Living for Seniors: The Printed Word](#skill-daily-living-for-seniors-the-printed-word) (National Federation of the Blind)
 - [Independent Living Skills Modules](#skill-independent-living-skills-modules)
+- [Laundry, Labeling Clothing, and Color Identifiers](#skill-laundry-labeling-clothing-and-color-identifiers) (National Federation of the Blind)
 - [Learn the Braille Alphabet and Numbers 1 to 10](#skill-learn-the-braille-alphabet-and-numbers-1-to-10)
 
 ### 2020 (14) {#by-year-2020}
@@ -1695,11 +2110,30 @@ Every lesson in alphabetical order, ignoring a leading A, An, or The, with its g
 - [Cafeteria Skills for the Blind or Visually Impaired Student](#skill-cafeteria-skills-for-the-blind-or-visually-impaired-student) (School and Science)
 - [The Caliber Organizer and PermaBraille Index Cards from APH](#skill-the-caliber-organizer-and-permabraille-index-cards-from-aph) (Home Management and Organization)
 - [Cane Travel](#skill-cane-travel) (Orientation and Mobility)
+- [Cane Travel for Seniors, January 23, 2023](#skill-cane-travel-for-seniors-january-23-2023) (Orientation and Mobility)
+- [Cane Travel for Seniors, January 24, 2023](#skill-cane-travel-for-seniors-january-24-2023) (Orientation and Mobility)
+- [Cane Travel for Seniors, January 25, 2023](#skill-cane-travel-for-seniors-january-25-2023) (Orientation and Mobility)
+- [Cane Travel for Seniors, January 26, 2023](#skill-cane-travel-for-seniors-january-26-2023) (Orientation and Mobility)
+- [Cane Travel for Seniors, January 27, 2023](#skill-cane-travel-for-seniors-january-27-2023) (Orientation and Mobility)
+- [Cane Travel for Seniors: Crossing Streets and Shorelining](#skill-cane-travel-for-seniors-crossing-streets-and-shorelining) (Orientation and Mobility)
+- [Cane Travel for Seniors: Indoor Travel](#skill-cane-travel-for-seniors-indoor-travel) (Orientation and Mobility)
+- [Cane Travel for Seniors: Outdoor Travel](#skill-cane-travel-for-seniors-outdoor-travel) (Orientation and Mobility)
+- [Cane Travel for Seniors: Public Transportation](#skill-cane-travel-for-seniors-public-transportation) (Orientation and Mobility)
+- [Cane Travel for Seniors: What the Cane Can Do for You](#skill-cane-travel-for-seniors-what-the-cane-can-do-for-you) (Orientation and Mobility)
 - [Compass Help, Part 3](#skill-compass-help-part-3) (Orientation and Mobility)
 - [Constant Contact and Approaching Doors, Part 2](#skill-constant-contact-and-approaching-doors-part-2) (Orientation and Mobility)
 - [Cooking After Vision Loss](#skill-cooking-after-vision-loss) (Cooking and Kitchen)
 - [Cooking an English Breakfast Blind-Friendly with The Blind Kitchen](#skill-cooking-an-english-breakfast-blind-friendly-with-the-blind-kitchen) (Cooking and Kitchen)
 - [Cooking and Baking with Low Vision](#skill-cooking-and-baking-with-low-vision) (Cooking and Kitchen)
+- [Cooking with Shelley: Finish the Dinner](#skill-cooking-with-shelley-finish-the-dinner) (Cooking and Kitchen)
+- [Cooking with Shelley: Step by Step Dinner Preparations](#skill-cooking-with-shelley-step-by-step-dinner-preparations) (Cooking and Kitchen)
+- [Daily Living for Seniors, January 23, 2023](#skill-daily-living-for-seniors-january-23-2023) (Home Management and Organization)
+- [Daily Living for Seniors, January 24, 2023](#skill-daily-living-for-seniors-january-24-2023) (Home Management and Organization)
+- [Daily Living for Seniors, January 25, 2023](#skill-daily-living-for-seniors-january-25-2023) (Home Management and Organization)
+- [Daily Living for Seniors, January 26, 2023](#skill-daily-living-for-seniors-january-26-2023) (Home Management and Organization)
+- [Daily Living for Seniors, January 27, 2023](#skill-daily-living-for-seniors-january-27-2023) (Home Management and Organization)
+- [Daily Living for Seniors: Clean Sweep](#skill-daily-living-for-seniors-clean-sweep) (Home Management and Organization)
+- [Daily Living for Seniors: The Printed Word](#skill-daily-living-for-seniors-the-printed-word) (Home Management and Organization)
 - [Folding Clothes](#skill-folding-clothes) (Clothing and Dressing)
 - [Folding Money](#skill-folding-money) (Money and Shopping)
 - [Frosty Hat: Loom Knitting](#skill-frosty-hat-loom-knitting) (Crafts and Tactile Art)
@@ -1734,6 +2168,7 @@ Every lesson in alphabetical order, ignoring a leading A, An, or The, with its g
 - [Lab Prep](#skill-lab-prep) (School and Science)
 - [Labeling, Part 1](#skill-labeling-part-1) (Home Management and Organization)
 - [Labeling, Part 2](#skill-labeling-part-2) (Home Management and Organization)
+- [Laundry, Labeling Clothing, and Color Identifiers](#skill-laundry-labeling-clothing-and-color-identifiers) (Clothing and Dressing)
 - [Learn the Braille Alphabet and Numbers 1 to 10](#skill-learn-the-braille-alphabet-and-numbers-1-to-10) (Braille)
 - [Learn the Braille Alphabet with a Muffin Tin](#skill-learn-the-braille-alphabet-with-a-muffin-tin) (Braille)
 - [Learn to Button](#skill-learn-to-button) (Clothing and Dressing)
@@ -1775,14 +2210,27 @@ Every lesson by the task it teaches, in alphabetical order of the task.
 - Braiding yarn and hair; making pom-poms and tassels: [Braids, Pom-poms and Tassels](#skill-braids-pom-poms-and-tassels)
 - Browning ground meat: [Low Vision and Blind Cooking Tip](#skill-low-vision-and-blind-cooking-tip)
 - Buttoning clothes: [Learn to Button](#skill-learn-to-button)
+- Cane travel: [Cane Travel for Seniors, January 23, 2023](#skill-cane-travel-for-seniors-january-23-2023)
+- Cane travel: [Cane Travel for Seniors, January 24, 2023](#skill-cane-travel-for-seniors-january-24-2023)
+- Cane travel: [Cane Travel for Seniors, January 25, 2023](#skill-cane-travel-for-seniors-january-25-2023)
+- Cane travel: [Cane Travel for Seniors, January 26, 2023](#skill-cane-travel-for-seniors-january-26-2023)
+- Cane travel: [Cane Travel for Seniors, January 27, 2023](#skill-cane-travel-for-seniors-january-27-2023)
 - Caring for a prosthetic eye: [Prosthetic Eye](#skill-prosthetic-eye)
+- Cleaning the house: [Daily Living for Seniors: Clean Sweep](#skill-daily-living-for-seniors-clean-sweep)
 - Cooking a full breakfast: [Cooking an English Breakfast Blind-Friendly with The Blind Kitchen](#skill-cooking-an-english-breakfast-blind-friendly-with-the-blind-kitchen)
 - Cooking a simple meal: [How Blind People Cook Food Alone](#skill-how-blind-people-cook-food-alone)
 - Cooking and baking: [Cooking and Baking with Low Vision](#skill-cooking-and-baking-with-low-vision)
 - Cooking on a stovetop: [Stovetop Use](#skill-stovetop-use)
 - Cooking safely: [Cooking After Vision Loss](#skill-cooking-after-vision-loss)
 - Cooking safely: [In the Kitchen with Vision Loss](#skill-in-the-kitchen-with-vision-loss)
+- Crossing streets and shorelining: [Cane Travel for Seniors: Crossing Streets and Shorelining](#skill-cane-travel-for-seniors-crossing-streets-and-shorelining)
+- Daily living skills: [Daily Living for Seniors, January 23, 2023](#skill-daily-living-for-seniors-january-23-2023)
+- Daily living skills: [Daily Living for Seniors, January 24, 2023](#skill-daily-living-for-seniors-january-24-2023)
+- Daily living skills: [Daily Living for Seniors, January 25, 2023](#skill-daily-living-for-seniors-january-25-2023)
+- Daily living skills: [Daily Living for Seniors, January 26, 2023](#skill-daily-living-for-seniors-january-26-2023)
+- Daily living skills: [Daily Living for Seniors, January 27, 2023](#skill-daily-living-for-seniors-january-27-2023)
 - Doing a science experiment: [Lab Experiment](#skill-lab-experiment)
+- Doing laundry and labeling clothing: [Laundry, Labeling Clothing, and Color Identifiers](#skill-laundry-labeling-clothing-and-color-identifiers)
 - Drawing tactile pictures with braille: [Halloween Braille Drawings](#skill-halloween-braille-drawings)
 - Drawing tactile pictures with braille: [Holiday Braille Drawings](#skill-holiday-braille-drawings)
 - Exploring a room's perimeter: [Perimeter Search, Part 1](#skill-perimeter-search-part-1)
@@ -1791,6 +2239,7 @@ Every lesson by the task it teaches, in alphabetical order of the task.
 - Finding a bus stop: [Locate a Bus Stop, Part 3](#skill-locate-a-bus-stop-part-3)
 - Folding clothes: [Folding Clothes](#skill-folding-clothes)
 - Folding money by denomination: [Folding Money](#skill-folding-money)
+- Getting started with a long white cane: [Cane Travel for Seniors: What the Cane Can Do for You](#skill-cane-travel-for-seniors-what-the-cane-can-do-for-you)
 - Getting through a cafeteria: [Cafeteria Skills for the Blind or Visually Impaired Student](#skill-cafeteria-skills-for-the-blind-or-visually-impaired-student)
 - Guiding a blind person: [Guiding Blind and Partially Sighted People: Dolly](#skill-guiding-blind-and-partially-sighted-people-dolly)
 - Guiding a blind person: [Guiding Blind and Partially Sighted People: Giles](#skill-guiding-blind-and-partially-sighted-people-giles)
@@ -1799,6 +2248,7 @@ Every lesson by the task it teaches, in alphabetical order of the task.
 - Guiding a blind person: [Sighted Guide Technique](#skill-sighted-guide-technique)
 - Handling cards and gifts: [Managing Holiday Cards and Gifts with Vision Loss](#skill-managing-holiday-cards-and-gifts-with-vision-loss)
 - Handling paperwork and forms: [Tackling Paperwork and Forms with Vision Loss](#skill-tackling-paperwork-and-forms-with-vision-loss)
+- Handling printed material: [Daily Living for Seniors: The Printed Word](#skill-daily-living-for-seniors-the-printed-word)
 - Holding a cane with the pencil grip: [How to Hold a White Cane: Pencil Grip](#skill-how-to-hold-a-white-cane-pencil-grip)
 - Holding a cane with the thumb grip: [How to Hold a White Cane: Thumb Grip](#skill-how-to-hold-a-white-cane-thumb-grip)
 - Identifying and counting coins: [How Do Blind People Count Coins?](#skill-how-do-blind-people-count-coins)
@@ -1820,6 +2270,8 @@ Every lesson by the task it teaches, in alphabetical order of the task.
 - Pouring with a liquid level indicator: [How Do You Pour Liquids Safely with No Vision?](#skill-how-do-you-pour-liquids-safely-with-no-vision)
 - Pouring with a liquid level indicator: [How to Use a Liquid Level Indicator](#skill-how-to-use-a-liquid-level-indicator)
 - Pouring with a liquid level indicator: [How to Use a Vibrating Liquid Level Indicator](#skill-how-to-use-a-vibrating-liquid-level-indicator)
+- Preparing a dinner: [Cooking with Shelley: Finish the Dinner](#skill-cooking-with-shelley-finish-the-dinner)
+- Preparing a dinner: [Cooking with Shelley: Step by Step Dinner Preparations](#skill-cooking-with-shelley-step-by-step-dinner-preparations)
 - Preparing fruits and vegetables: [Fruit and Veggie Prep](#skill-fruit-and-veggie-prep)
 - Purling and binding off with needles: [Needle Knitting: Binding Off](#skill-needle-knitting-binding-off)
 - Reading braille letters and numbers: [Learn the Braille Alphabet and Numbers 1 to 10](#skill-learn-the-braille-alphabet-and-numbers-1-to-10)
@@ -1834,6 +2286,9 @@ Every lesson by the task it teaches, in alphabetical order of the task.
 - Taking medication: [Self Medicating Techniques](#skill-self-medicating-techniques)
 - Teaching independent living skills: [Independent Living Skills Modules](#skill-independent-living-skills-modules)
 - Traveling by air: [Air Travel and Vision Loss](#skill-air-travel-and-vision-loss)
+- Traveling by public transit with a cane: [Cane Travel for Seniors: Public Transportation](#skill-cane-travel-for-seniors-public-transportation)
+- Traveling indoors with a cane: [Cane Travel for Seniors: Indoor Travel](#skill-cane-travel-for-seniors-indoor-travel)
+- Traveling outdoors with a cane: [Cane Travel for Seniors: Outdoor Travel](#skill-cane-travel-for-seniors-outdoor-travel)
 - Traveling through crowds with a cane: [How to Travel in Congested Areas with a White Cane](#skill-how-to-travel-in-congested-areas-with-a-white-cane)
 - Traveling with a cane: [Cane Travel](#skill-cane-travel)
 - Traveling with a long white cane: [Using an NFB Cane](#skill-using-an-nfb-cane)
